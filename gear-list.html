@@ -135,6 +135,10 @@ main.wrap{padding-top:30px}
 .tabs .tb>span{position:relative;z-index:1;display:flex;flex:1;align-self:stretch;align-items:center;justify-content:center;padding:3px 18px 4px}
 .strip a{padding:0;align-items:stretch}
 .strip a>span{display:flex;flex:1;align-self:stretch;align-items:center;justify-content:center;padding:0 14px}
+
+/* site name sits above the menu; the tabs hang from the rule beneath it */
+.masthead{padding-top:18px}
+.masthead+.tabs{margin-top:10px}
 </style>
 <style>
 .screen iframe,.player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
@@ -148,9 +152,7 @@ dialog.player button{cursor:pointer;font:inherit;padding:6px 18px}
 </head>
 <body>
 <div class="page">
-<nav class="tabs" aria-label="Contents"><a class="tb t1 " href="recent-films.html"><span>Film</span></a><a class="tb t3 " href="radio.html"><span>Radio</span></a><a class="tb t6 " href="publications.html"><span>Writing</span></a><a class="tb t4" href="about.html"><span>About</span></a><a class="tb t5 on" href="hire.html"><span>Hire me</span></a></nav>
-
-<header class="wrap" style="padding-top:20px">
+<header class="wrap masthead">
 <div class="banner">
 <div class="lockup">
 <a class="name" href="index.html" aria-label="Gareth Stack, home"><span aria-hidden="true"><b>G</b>areth <b>S</b>tack</span></a>
@@ -158,6 +160,9 @@ dialog.player button{cursor:pointer;font:inherit;padding:6px 18px}
 </div>
 </div>
 </header>
+<nav class="tabs" aria-label="Contents"><a class="tb t1 " href="recent-films.html"><span>Film</span></a><a class="tb t3 " href="radio.html"><span>Radio</span></a><a class="tb t6 " href="publications.html"><span>Writing</span></a><a class="tb t4" href="about.html"><span>About</span></a><a class="tb t5 on" href="hire.html"><span>Hire me</span></a></nav>
+
+
 <main class="wrap">
 <div class="head title"><h1 class="pagename">Gear list</h1></div>
 <p class="back-link"><a href="hire.html">&#8592; Back to Hire me</a></p>

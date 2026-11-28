@@ -124,6 +124,10 @@ main .drop{display:flow-root}main .drop::first-letter{float:left;font:700 76px/.
 .tabs .tb>span{position:relative;z-index:1;display:flex;flex:1;align-self:stretch;align-items:center;justify-content:center;padding:3px 18px 4px}
 .strip a{padding:0;align-items:stretch}
 .strip a>span{display:flex;flex:1;align-self:stretch;align-items:center;justify-content:center;padding:0 14px}
+
+/* site name sits above the menu; the tabs hang from the rule beneath it */
+.masthead{padding-top:18px}
+.masthead+.tabs{margin-top:10px}
 </style>
 <style>
 .screen iframe,.player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
@@ -137,9 +141,7 @@ dialog.player button{cursor:pointer;font:inherit;padding:6px 18px}
 </head>
 <body>
 <div class="page">
-<nav class="tabs" aria-label="Contents"><a class="tb t1 " href="recent-films.html"><span>Film</span></a><a class="tb t3 " href="radio.html"><span>Radio</span></a><a class="tb t6 on" href="publications.html"><span>Writing</span></a><a class="tb t4" href="about.html"><span>About</span></a><a class="tb t5" href="hire.html"><span>Hire me</span></a></nav>
-<nav class="strip s-writing" aria-label="Writing pages"><a href="scriptwriting.html" class="here" aria-current="true"><span>Scriptwriting</span></a><span class="gem" aria-hidden="true"></span><a href="publications.html"><span>Publications</span></a><span class="gem" aria-hidden="true"></span><a href="unpublished.html"><span>Unpublished</span></a><span class="gem" aria-hidden="true"></span><a href="https://garethstack.wordpress.com/latest-posts/" target="_blank" rel="noopener"><span>Blog</span></a></nav>
-<header class="wrap" style="padding-top:20px">
+<header class="wrap masthead">
 <div class="banner">
 <div class="lockup">
 <a class="name" href="index.html" aria-label="Gareth Stack, home"><span aria-hidden="true"><b>G</b>areth <b>S</b>tack</span></a>
@@ -147,6 +149,9 @@ dialog.player button{cursor:pointer;font:inherit;padding:6px 18px}
 </div>
 </div>
 </header>
+<nav class="tabs" aria-label="Contents"><a class="tb t1 " href="recent-films.html"><span>Film</span></a><a class="tb t3 " href="radio.html"><span>Radio</span></a><a class="tb t6 on" href="publications.html"><span>Writing</span></a><a class="tb t4" href="about.html"><span>About</span></a><a class="tb t5" href="hire.html"><span>Hire me</span></a></nav>
+<nav class="strip s-writing" aria-label="Writing pages"><a href="scriptwriting.html" class="here" aria-current="true"><span>Scriptwriting</span></a><span class="gem" aria-hidden="true"></span><a href="publications.html"><span>Publications</span></a><span class="gem" aria-hidden="true"></span><a href="unpublished.html"><span>Unpublished</span></a><span class="gem" aria-hidden="true"></span><a href="https://garethstack.wordpress.com/latest-posts/" target="_blank" rel="noopener"><span>Blog</span></a></nav>
+
 <main class="wrap">
 <div class="head title"><h1 class="pagename">Scriptwriting</h1></div>
 <div class="prose"><p class="drop">I write for radio, stage and screen. My work takes the audience into uncomfortable places, using humour to explore our culture’s contradictions.</p><figure class="inset"><img class="photo" src="assets/48de06e3f788.jpg" alt="A crew with headphones and a boom microphone recording outdoors"><figcaption class="fig" style="margin-top:28px"><b>Fig. 1</b>Recording on location.</figcaption></figure><h2>Feature</h2><p><em>Grotto</em> · spec feature script</p><h2>Stage</h2><p><a target="_blank" rel="noopener" href="https://garethstack.wordpress.com/2017/02/27/two-great-reviews-for-mic-drop/">Mic Drop</a>, play staged at the Scene + Heard Festival.<br><a target="_blank" rel="noopener" href="https://garethstack.wordpress.com/2017/02/27/two-great-reviews-for-mic-drop/">One Night, Forever Ago</a>, play staged at the New Irish Playbook.</p><h2>Radio drama</h2><p><a target="_blank" rel="noopener" href="https://garethstack.wordpress.com/2018/04/17/mic-drop-radio-drama/">Mic Drop</a> - adapted from the play, broadcast on Newstalk.<br>The Wall in the Mind – <a target="_blank" rel="noopener" href="https://garethstack.wordpress.com/tag/wallinthemind">Radio series</a>, broadcast on Newstalk<br>The Wedding Tree – <a target="_blank" rel="noopener" href="https://garethstack.wordpress.com/2016/08/13/the-wedding-tree/">Radio drama</a>, broadcast on Newstalk<br>Choices – <a target="_blank" rel="noopener" href="https://garethstack.wordpress.com/tag/choicescomedy">Radio series</a>, broadcast on Dublin City FM.<br>Any Other Dublin – <a target="_blank" rel="noopener" href="https://garethstack.wordpress.com/tag/anyotherdublincomedy/">Radio Series</a>, broadcast on Dublin City FM<br>Been There; Seen There – <a target="_blank" rel="noopener" href="https://garethstack.wordpress.com/tag/beentherecomedy/">Radio Series</a>, broadcast on Near FM<br>(with Gordon Rochford &amp; Allison Spittle)<br>The Emerald Arts – (<a target="_blank" rel="noopener" href="https://garethstack.wordpress.com/tag/emeraldartscomedy">Radio Series</a>, broadcast on Near FM)<br>(with Andrew Booth &amp; John Hoysted)<br>The Invisible Tour Guide – 2009 – <a target="_blank" rel="noopener" href="http://theinvisibletourguide.com/">episodes 1 – 6</a></p></div>

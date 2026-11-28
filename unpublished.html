@@ -125,6 +125,10 @@ main .drop{display:flow-root}main .drop::first-letter{float:left;font:700 76px/.
 .strip a{padding:0;align-items:stretch}
 .strip a>span{display:flex;flex:1;align-self:stretch;align-items:center;justify-content:center;padding:0 14px}
 main .works{list-style:none;margin:0 0 8px;padding:0}main .works li{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:2px 24px;padding:7px 0;border-bottom:1px dotted rgba(63,74,86,.45)}main .works .wt{font-weight:700}main .works .wm{font-size:.86em;opacity:.85}main .prose h3{margin:22px 0 4px}
+
+/* site name sits above the menu; the tabs hang from the rule beneath it */
+.masthead{padding-top:18px}
+.masthead+.tabs{margin-top:10px}
 </style>
 <style>
 .screen iframe,.player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
@@ -138,9 +142,7 @@ dialog.player button{cursor:pointer;font:inherit;padding:6px 18px}
 </head>
 <body>
 <div class="page">
-<nav class="tabs" aria-label="Contents"><a class="tb t1 " href="recent-films.html"><span>Film</span></a><a class="tb t3 " href="radio.html"><span>Radio</span></a><a class="tb t6 on" href="publications.html"><span>Writing</span></a><a class="tb t4" href="about.html"><span>About</span></a><a class="tb t5" href="hire.html"><span>Hire me</span></a></nav>
-<nav class="strip s-writing" aria-label="Writing pages"><a href="scriptwriting.html"><span>Scriptwriting</span></a><span class="gem" aria-hidden="true"></span><a href="publications.html"><span>Publications</span></a><span class="gem" aria-hidden="true"></span><a href="unpublished.html" class="here" aria-current="true"><span>Unpublished</span></a><span class="gem" aria-hidden="true"></span><a href="https://garethstack.wordpress.com/latest-posts/" target="_blank" rel="noopener"><span>Blog</span></a></nav>
-<header class="wrap" style="padding-top:20px">
+<header class="wrap masthead">
 <div class="banner">
 <div class="lockup">
 <a class="name" href="index.html" aria-label="Gareth Stack, home"><span aria-hidden="true"><b>G</b>areth <b>S</b>tack</span></a>
@@ -148,6 +150,9 @@ dialog.player button{cursor:pointer;font:inherit;padding:6px 18px}
 </div>
 </div>
 </header>
+<nav class="tabs" aria-label="Contents"><a class="tb t1 " href="recent-films.html"><span>Film</span></a><a class="tb t3 " href="radio.html"><span>Radio</span></a><a class="tb t6 on" href="publications.html"><span>Writing</span></a><a class="tb t4" href="about.html"><span>About</span></a><a class="tb t5" href="hire.html"><span>Hire me</span></a></nav>
+<nav class="strip s-writing" aria-label="Writing pages"><a href="scriptwriting.html"><span>Scriptwriting</span></a><span class="gem" aria-hidden="true"></span><a href="publications.html"><span>Publications</span></a><span class="gem" aria-hidden="true"></span><a href="unpublished.html" class="here" aria-current="true"><span>Unpublished</span></a><span class="gem" aria-hidden="true"></span><a href="https://garethstack.wordpress.com/latest-posts/" target="_blank" rel="noopener"><span>Blog</span></a></nav>
+
 <main class="wrap">
 <div class="head title"><h1 class="pagename">Unpublished</h1></div>
 <div class="prose"><p class="drop">Unpublished fiction, creative non-fiction and scripts. Currently seeking publication.</p><h2>Books and novels</h2><ul class="works"><li><span class="wt">Yearning</span><span class="wm">Comic memoir</span></li><li><span class="wt">Hip Novel <span style="font-weight:400">(With Brabazon Booth)</span></span><span class="wm">Comic novel</span></li><li><span class="wt">The Wager</span><span class="wm">Comic novel</span></li></ul><h2>Strangers in Berlin</h2><ul class="works"><li><span class="wt">Gora</span><span class="wm">Short story</span></li><li><span class="wt">The Queen of Kreuzberg</span><span class="wm">Short story</span></li><li><span class="wt">The Gift of Memory</span><span class="wm">Short story</span></li><li><span class="wt">Departures</span><span class="wm">Short story</span></li><li><span class="wt">The Cynic</span><span class="wm">Short story</span></li><li><span class="wt">Strangers in Berlin</span><span class="wm">Short story</span></li><li><span class="wt">The Humanoid</span><span class="wm">Short story</span></li><li><span class="wt">He has a haunting quality</span><span class="wm">Short story</span></li></ul><h2>Short fiction</h2><ul class="works"><li><span class="wt">Departures / Antipode</span><span class="wm">Short story</span></li><li><span class="wt">Spiritual Experience</span><span class="wm">Short story</span></li><li><span class="wt">Intimacy</span><span class="wm">Short story</span></li><li><span class="wt">The Wedding Tree / Inosculation</span><span class="wm">Short story</span></li><li><span class="wt">Ghosts of Central Station</span><span class="wm">Short story</span></li></ul><h2>Science fiction and horror</h2><ul class="works"><li><span class="wt">Blood</span><span class="wm">Short story</span></li><li><span class="wt">The Cave</span><span class="wm">Short story</span></li><li><span class="wt">Herbert Bowman Lay Absolutely Still</span><span class="wm">Short story</span></li><li><span class="wt">Frame Shift</span><span class="wm">Short story</span></li></ul><h2>Scripts</h2><ul class="works"><li><span class="wt">Grotto</span><span class="wm">Feature screenplay</span></li><li><span class="wt">The Caretaker <span style="font-weight:400">(With Andy McGarry)</span></span><span class="wm">Short screenplay</span></li><li><span class="wt">Keeper of Heaven</span><span class="wm">Short screenplay</span></li><li><span class="wt">Like &amp; Friend</span><span class="wm">Radio drama</span></li><li><span class="wt">The Shlurp</span><span class="wm">Radio drama</span></li><li><span class="wt">Montrose / The A.R.T of Television</span><span class="wm">Stage play</span></li><li><span class="wt">One Night, Forever Ago</span><span class="wm">Radio, film and stage versions</span></li></ul></div>

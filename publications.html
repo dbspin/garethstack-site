@@ -124,6 +124,10 @@ main .drop{display:flow-root}main .drop::first-letter{float:left;font:700 76px/.
 .tabs .tb>span{position:relative;z-index:1;display:flex;flex:1;align-self:stretch;align-items:center;justify-content:center;padding:3px 18px 4px}
 .strip a{padding:0;align-items:stretch}
 .strip a>span{display:flex;flex:1;align-self:stretch;align-items:center;justify-content:center;padding:0 14px}
+
+/* site name sits above the menu; the tabs hang from the rule beneath it */
+.masthead{padding-top:18px}
+.masthead+.tabs{margin-top:10px}
 </style>
 <style>
 .screen iframe,.player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
@@ -137,9 +141,7 @@ dialog.player button{cursor:pointer;font:inherit;padding:6px 18px}
 </head>
 <body>
 <div class="page">
-<nav class="tabs" aria-label="Contents"><a class="tb t1 " href="recent-films.html"><span>Film</span></a><a class="tb t3 " href="radio.html"><span>Radio</span></a><a class="tb t6 on" href="publications.html"><span>Writing</span></a><a class="tb t4" href="about.html"><span>About</span></a><a class="tb t5" href="hire.html"><span>Hire me</span></a></nav>
-<nav class="strip s-writing" aria-label="Writing pages"><a href="scriptwriting.html"><span>Scriptwriting</span></a><span class="gem" aria-hidden="true"></span><a href="publications.html" class="here" aria-current="true"><span>Publications</span></a><span class="gem" aria-hidden="true"></span><a href="unpublished.html"><span>Unpublished</span></a><span class="gem" aria-hidden="true"></span><a href="https://garethstack.wordpress.com/latest-posts/" target="_blank" rel="noopener"><span>Blog</span></a></nav>
-<header class="wrap" style="padding-top:20px">
+<header class="wrap masthead">
 <div class="banner">
 <div class="lockup">
 <a class="name" href="index.html" aria-label="Gareth Stack, home"><span aria-hidden="true"><b>G</b>areth <b>S</b>tack</span></a>
@@ -147,6 +149,9 @@ dialog.player button{cursor:pointer;font:inherit;padding:6px 18px}
 </div>
 </div>
 </header>
+<nav class="tabs" aria-label="Contents"><a class="tb t1 " href="recent-films.html"><span>Film</span></a><a class="tb t3 " href="radio.html"><span>Radio</span></a><a class="tb t6 on" href="publications.html"><span>Writing</span></a><a class="tb t4" href="about.html"><span>About</span></a><a class="tb t5" href="hire.html"><span>Hire me</span></a></nav>
+<nav class="strip s-writing" aria-label="Writing pages"><a href="scriptwriting.html"><span>Scriptwriting</span></a><span class="gem" aria-hidden="true"></span><a href="publications.html" class="here" aria-current="true"><span>Publications</span></a><span class="gem" aria-hidden="true"></span><a href="unpublished.html"><span>Unpublished</span></a><span class="gem" aria-hidden="true"></span><a href="https://garethstack.wordpress.com/latest-posts/" target="_blank" rel="noopener"><span>Blog</span></a></nav>
+
 <main class="wrap">
 <div class="head title"><h1 class="pagename">Publications</h1></div>
 <div class="prose"><p class="drop">I write for radio, stage and screen. My articles on music, sex, film and travel have appeared in a variety of publications. I've blogged on technology, privacy, politics, music and podcasting since the late 1990s.</p><figure class="inset"><img class="photo" src="assets/6e3bd891e0a8.jpg" alt="A speaker with a microphone before a seated, smiling audience"><figcaption class="fig" style="margin-top:28px"><b>Fig. 1</b>At the microphone before a live audience.</figcaption></figure><h2>Film reviews</h2><p><em>No More Workhorse</em><br><br><a target="_blank" rel="noopener" href="https://nomoreworkhorse.com/2016/09/22/the-girl-with-all-the-gifts-film-review/">The Girl with all the Gifts</a><br><a target="_blank" rel="noopener" href="https://nomoreworkhorse.com/2016/09/06/hell-or-high-water-film-review/">Hell or High Water</a><br><a target="_blank" rel="noopener" href="https://nomoreworkhorse.com/2016/08/22/war-dogs-film-review/">War Dogs</a></p>

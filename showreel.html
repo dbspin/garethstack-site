@@ -123,6 +123,10 @@ main.wrap{padding-top:30px}
 .tabs .tb>span{position:relative;z-index:1;display:flex;flex:1;align-self:stretch;align-items:center;justify-content:center;padding:3px 18px 4px}
 .strip a{padding:0;align-items:stretch}
 .strip a>span{display:flex;flex:1;align-self:stretch;align-items:center;justify-content:center;padding:0 14px}
+
+/* site name sits above the menu; the tabs hang from the rule beneath it */
+.masthead{padding-top:18px}
+.masthead+.tabs{margin-top:10px}
 </style>
 <style>
 .screen iframe,.player iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
@@ -136,9 +140,7 @@ dialog.player button{cursor:pointer;font:inherit;padding:6px 18px}
 </head>
 <body>
 <div class="page">
-<nav class="tabs" aria-label="Contents"><a class="tb t1 on" href="recent-films.html"><span>Film</span></a><a class="tb t3 " href="radio.html"><span>Radio</span></a><a class="tb t6 " href="publications.html"><span>Writing</span></a><a class="tb t4" href="about.html"><span>About</span></a><a class="tb t5" href="hire.html"><span>Hire me</span></a></nav>
-<nav class="strip s-film" aria-label="Film pages"><a href="recent-films.html"><span>Films</span></a><span class="gem" aria-hidden="true"></span><a href="showreel.html" class="here" aria-current="true"><span>Showreel</span></a><span class="gem" aria-hidden="true"></span><a href="cinematography.html"><span>Cinematography</span></a></nav>
-<header class="wrap" style="padding-top:20px">
+<header class="wrap masthead">
 <div class="banner">
 <div class="lockup">
 <a class="name" href="index.html" aria-label="Gareth Stack, home"><span aria-hidden="true"><b>G</b>areth <b>S</b>tack</span></a>
@@ -146,6 +148,9 @@ dialog.player button{cursor:pointer;font:inherit;padding:6px 18px}
 </div>
 </div>
 </header>
+<nav class="tabs" aria-label="Contents"><a class="tb t1 on" href="recent-films.html"><span>Film</span></a><a class="tb t3 " href="radio.html"><span>Radio</span></a><a class="tb t6 " href="publications.html"><span>Writing</span></a><a class="tb t4" href="about.html"><span>About</span></a><a class="tb t5" href="hire.html"><span>Hire me</span></a></nav>
+<nav class="strip s-film" aria-label="Film pages"><a href="recent-films.html"><span>Films</span></a><span class="gem" aria-hidden="true"></span><a href="showreel.html" class="here" aria-current="true"><span>Showreel</span></a><span class="gem" aria-hidden="true"></span><a href="cinematography.html"><span>Cinematography</span></a></nav>
+
 <main class="wrap">
 <div class="head title"><h1 class="pagename">Showreel</h1></div>
 <figure class="viewer stage" style="margin-top:0"><div class="bar"><span>Media viewer</span><span>Showreel</span></div><video src="assets/66dd00820461.mp4" poster="assets/686d8f62589c.jpg" controls playsinline preload="metadata" aria-label="Showreel"></video></figure><p class="fig" style="text-align:center"><b>Fig. 1</b>Moving pictures: drama, documentary and comedy.</p>
