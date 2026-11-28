@@ -137,6 +137,8 @@ dialog.player .frame{position:relative;aspect-ratio:16/9;background:#000}
 dialog.player .tools{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:8px 2px 0;font:600 15px 'Source Sans 3',sans-serif}
 dialog.player button{cursor:pointer;font:inherit;padding:6px 18px}
 .hp{position:absolute;left:-9999px}
+.viewer.audio{clear:both;margin:0 0 34px}
+.viewer.audio iframe{display:block;width:100%;border:0;background:#fff}
 </style>
 </head>
 <body>
@@ -156,7 +158,7 @@ dialog.player button{cursor:pointer;font:inherit;padding:6px 18px}
 <div class="head title"><h1 class="pagename">Documentaries</h1></div>
 <div class="prose"><p class="drop">My documentaries focus on exploring under examined worlds, from a school where students don't have to go to class, to Irish musicians who create music using video game consoles and recycled computers.</p>
 <p>I record on location, capturing the life and sounds of these unique people and places, and placing them in context using rich sound design and humane insightful interviews.</p><figure class="inset"><img class="photo" src="assets/b60f0d77a302.jpg" alt="A crew with headphones and a boom microphone recording outdoors"><figcaption class="fig" style="margin-top:28px"><b>Fig. 1</b>Recording on location.</figcaption></figure>
-<a class="media" href="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/playlists/50882546" target="_blank" rel="noopener"><span class="knob" aria-hidden="true"></span><span><strong>Documentaries playlist 1</strong><br><span class="where">Listen on SoundCloud</span></span></a><a class="media" href="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/playlists/214477346" target="_blank" rel="noopener"><span class="knob" aria-hidden="true"></span><span><strong>Documentaries playlist 2</strong><br><span class="where">Listen on SoundCloud</span></span></a>
+<div class="viewer audio"><div class="bar"><span>Audio player</span><span>Documentaries playlist 1</span></div><iframe src="https://w.soundcloud.com/player/?url=https%3A%2F%2Fapi.soundcloud.com%2Fplaylists%2F50882546&amp;color=%2314645c&amp;auto_play=false&amp;show_comments=false&amp;show_teaser=false&amp;hide_related=true&amp;visual=false" title="Documentaries playlist 1 on SoundCloud" height="400" loading="lazy" allow="autoplay; encrypted-media"></iframe></div><div class="viewer audio"><div class="bar"><span>Audio player</span><span>Documentaries playlist 2</span></div><iframe src="https://w.soundcloud.com/player/?url=https%3A%2F%2Fapi.soundcloud.com%2Fplaylists%2F214477346&amp;color=%2314645c&amp;auto_play=false&amp;show_comments=false&amp;show_teaser=false&amp;hide_related=true&amp;visual=false" title="Documentaries playlist 2 on SoundCloud" height="400" loading="lazy" allow="autoplay; encrypted-media"></iframe></div>
 </div>
 <nav class="seealso" style="margin-bottom:12px" aria-labelledby="see-h"><h2 id="see-h">See also</h2><a href="podcasts.html">Podcasts</a><a href="radio.html">About my radio work</a></nav>
 <nav class="pager section-pager" aria-label="More in Radio"><span></span><a href="reports.html">Reports &#8594;</a></nav>

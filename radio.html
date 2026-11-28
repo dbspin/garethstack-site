@@ -137,6 +137,8 @@ dialog.player .frame{position:relative;aspect-ratio:16/9;background:#000}
 dialog.player .tools{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:8px 2px 0;font:600 15px 'Source Sans 3',sans-serif}
 dialog.player button{cursor:pointer;font:inherit;padding:6px 18px}
 .hp{position:absolute;left:-9999px}
+.viewer.audio{clear:both;margin:0 0 34px}
+.viewer.audio iframe{display:block;width:100%;border:0;background:#fff}
 </style>
 </head>
 <body>
@@ -155,7 +157,7 @@ dialog.player button{cursor:pointer;font:inherit;padding:6px 18px}
 <main class="wrap">
 <div class="head title"><h1 class="pagename">About my radio work</h1></div>
 <div class="prose"><p class="drop">I worked as an independent radio producer for a decade, writing and directing documentary and drama series for local and national radio with my company 'Dead Medium Productions'. You can learn about most of these shows and stream them below.</p><figure class="inset"><img class="photo" src="assets/48de06e3f788.jpg" alt="A crew with headphones and a boom microphone recording outdoors"><figcaption class="fig" style="margin-top:28px"><b>Fig. 1</b>Recording on location.</figcaption></figure>
-<a class="media" href="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/playlists/1860839412" target="_blank" rel="noopener"><span class="knob" aria-hidden="true"></span><span><strong>Radio playlist</strong><br><span class="where">Listen on SoundCloud</span></span></a></div>
+<div class="viewer audio"><div class="bar"><span>Audio player</span><span>Radio playlist</span></div><iframe src="https://w.soundcloud.com/player/?url=https%3A%2F%2Fapi.soundcloud.com%2Fplaylists%2F1860839412&amp;color=%2314645c&amp;auto_play=false&amp;show_comments=false&amp;show_teaser=false&amp;hide_related=true&amp;visual=false" title="Radio playlist on SoundCloud" height="400" loading="lazy" allow="autoplay; encrypted-media"></iframe></div></div>
 <nav class="seealso" style="margin-bottom:12px" aria-labelledby="see-h"><h2 id="see-h">See also</h2><a href="scriptwriting.html">Scriptwriting</a><a href="publications.html">Publications</a><a href="about.html">About me</a></nav>
 <nav class="pager section-pager" aria-label="More in Radio"><span></span><a href="documentaries.html">Documentaries &#8594;</a></nav>
 </main>

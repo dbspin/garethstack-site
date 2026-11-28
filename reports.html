@@ -137,6 +137,8 @@ dialog.player .frame{position:relative;aspect-ratio:16/9;background:#000}
 dialog.player .tools{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:8px 2px 0;font:600 15px 'Source Sans 3',sans-serif}
 dialog.player button{cursor:pointer;font:inherit;padding:6px 18px}
 .hp{position:absolute;left:-9999px}
+.viewer.audio{clear:both;margin:0 0 34px}
+.viewer.audio iframe{display:block;width:100%;border:0;background:#fff}
 </style>
 </head>
 <body>
@@ -156,7 +158,7 @@ dialog.player button{cursor:pointer;font:inherit;padding:6px 18px}
 <div class="head title"><h1 class="pagename">Reports</h1></div>
 <div class="prose"><p class="drop">Between 2014 and 2016 I created a series of packages for RTE Lyric FM's Culture File. These mini-documentaries covered everything from experimental music to virtual reality, the Arts &amp; Crafts architectural movement to radio drama created by and for the blind.</p>
 <p>These reports led to a series of collaborations with creators like theatre maker Ciaran Taylor. They also afforded me the chance to speak with incredible Irish artists like Amanda Coogan, Adrian Dunbar and Kevin Barry.</p>
-<a class="media" href="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/playlists/212200325" target="_blank" rel="noopener"><span class="knob" aria-hidden="true"></span><span><strong>Reports playlist</strong><br><span class="where">Listen on SoundCloud</span></span></a>
+<div class="viewer audio"><div class="bar"><span>Audio player</span><span>Reports playlist</span></div><iframe src="https://w.soundcloud.com/player/?url=https%3A%2F%2Fapi.soundcloud.com%2Fplaylists%2F212200325&amp;color=%2314645c&amp;auto_play=false&amp;show_comments=false&amp;show_teaser=false&amp;hide_related=true&amp;visual=false" title="Reports playlist on SoundCloud" height="400" loading="lazy" allow="autoplay; encrypted-media"></iframe></div>
 </div>
 <nav class="seealso" style="margin-bottom:12px" aria-labelledby="see-h"><h2 id="see-h">See also</h2><a href="podcasts.html">Podcasts</a><a href="radio.html">About my radio work</a></nav>
 <nav class="pager section-pager" aria-label="More in Radio"><a href="documentaries.html">&#8592; Documentaries</a><a href="drama.html">Drama &#8594;</a></nav>
