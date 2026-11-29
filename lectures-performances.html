@@ -218,7 +218,13 @@ dialog.player button{cursor:pointer;font:inherit;padding:6px 18px}
   function label(){if(b)b.textContent=v.paused?'Play':'Pause'}
   function toggle(){if(v.paused){var p=v.play();if(p)p.catch(label)}else v.pause()}
   v.addEventListener('play',label);v.addEventListener('pause',label);
-  v.addEventListener('click',toggle);if(b)b.addEventListener('click',toggle);
+  v.addEventListener('click',function(){if(!v.controls)toggle()});if(b)b.addEventListener('click',toggle);
+  var fs=document.querySelector('button[data-reel-full]');
+  var enter=v.requestFullscreen||v.webkitRequestFullscreen||v.webkitEnterFullscreen;
+  if(fs){if(enter)fs.addEventListener('click',function(){enter.call(v)});else fs.hidden=true}
+  // standard controls while full screen, so there is a visible way out
+  function change(){var on=(document.fullscreenElement||document.webkitFullscreenElement)===v;v.controls=on;if(!on)v.muted=true}
+  document.addEventListener('fullscreenchange',change);document.addEventListener('webkitfullscreenchange',change);
   v.muted=true;
   if(v.dataset.src)v.src=matchMedia('(max-width:700px)').matches?v.dataset.small:v.dataset.src;
   if(matchMedia('(prefers-reduced-motion: reduce)').matches){v.removeAttribute('autoplay');v.pause()}
