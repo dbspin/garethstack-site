@@ -155,6 +155,8 @@ dialog.player .frame{position:relative;aspect-ratio:16/9;background:#000}
 dialog.player .tools{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:8px 2px 0;font:600 15px 'Source Sans 3',sans-serif}
 dialog.player button{cursor:pointer;font:inherit;padding:6px 18px}
 .hp{position:absolute;left:-9999px}
+.viewer video.reel-max{position:fixed;left:0;top:0;width:100%;height:100%;height:100dvh;max-width:none;aspect-ratio:auto;object-fit:contain;background:#000;z-index:1000}
+.reel-close{position:fixed;right:12px;top:12px;top:calc(12px + env(safe-area-inset-top));z-index:1001;min-height:44px;padding:0 20px;cursor:pointer;background:#dde1e8;color:#17150f;border:3px solid;border-color:#fff #6b7280 #6b7280 #fff;font:600 15px 'EB Garamond',Georgia,serif;letter-spacing:.12em;text-transform:uppercase}
 .viewer.audio{clear:both;margin:0 0 34px}
 .viewer.audio iframe{display:block;width:100%;border:0;background:#fff}
 </style>
@@ -221,12 +223,30 @@ dialog.player button{cursor:pointer;font:inherit;padding:6px 18px}
   function toggle(){if(v.paused){var p=v.play();if(p)p.catch(label)}else v.pause()}
   v.addEventListener('play',label);v.addEventListener('pause',label);
   v.addEventListener('click',function(){if(!v.controls)toggle()});if(b)b.addEventListener('click',toggle);
-  var fs=document.querySelector('button[data-reel-full]');
-  var enter=v.requestFullscreen||v.webkitRequestFullscreen||v.webkitEnterFullscreen;
-  if(fs){if(enter)fs.addEventListener('click',function(){enter.call(v)});else fs.hidden=true}
+  var fs=document.querySelector('button[data-reel-full]'),shut=null;
+  function isFull(){return document.fullscreenElement===v||document.webkitFullscreenElement===v||!!v.webkitDisplayingFullscreen}
+  function sound(on){v.controls=on;if(!on)v.muted=true}
+  function key(e){if(e.key==='Escape')shrink()}
+  function shrink(){if(!shut)return;v.classList.remove('reel-max');document.documentElement.style.overflow='';shut.remove();shut=null;document.removeEventListener('keydown',key);sound(false);if(fs)fs.focus()}
+  /* backup when the browser will not go full screen: the video fills the window */
+  function expand(){
+    if(shut||isFull())return;
+    v.classList.add('reel-max');document.documentElement.style.overflow='hidden';sound(true);
+    shut=document.createElement('button');shut.type='button';shut.className='reel-close';shut.textContent='Close';
+    shut.addEventListener('click',shrink);document.body.appendChild(shut);document.addEventListener('keydown',key);shut.focus();
+  }
+  function native(){try{if(v.webkitEnterFullscreen){v.webkitEnterFullscreen();return true}}catch(e){}return false}
+  if(fs)fs.addEventListener('click',function(){
+    var std=v.requestFullscreen||v.webkitRequestFullscreen,allowed=document.fullscreenEnabled||document.webkitFullscreenEnabled;
+    if(std&&allowed){try{var r=std.call(v);if(r&&r.catch)r.catch(function(){if(!native())expand()})}catch(e){if(!native())expand()}}
+    else if(!native())expand();
+    setTimeout(function(){if(!isFull())expand()},900);
+  });
   // standard controls while full screen, so there is a visible way out
-  function change(){var on=(document.fullscreenElement||document.webkitFullscreenElement)===v;v.controls=on;if(!on)v.muted=true}
+  function change(){var on=isFull();if(on)shrink();if(!shut)sound(on)}
   document.addEventListener('fullscreenchange',change);document.addEventListener('webkitfullscreenchange',change);
+  v.addEventListener('webkitbeginfullscreen',function(){shrink();sound(true)});
+  v.addEventListener('webkitendfullscreen',function(){sound(false)});
   v.muted=true;
   if(v.dataset.src)v.src=matchMedia('(max-width:700px)').matches?v.dataset.small:v.dataset.src;
   if(matchMedia('(prefers-reduced-motion: reduce)').matches){v.removeAttribute('autoplay');v.pause()}
