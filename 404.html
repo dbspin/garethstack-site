@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<script>(function(){var root="/",p=location.pathname;if(p.indexOf(root)!==0)return;var r=p.slice(root.length);if(!/^(\d{4}\/\d{2}\/|category\/|tag\/|wp-content\/)/.test(r))return;try{if(sessionStorage.getItem('fwd')===p)return;sessionStorage.setItem('fwd',p)}catch(e){}location.replace("https://garethstack.wordpress.com/"+r+location.search)})();</script>
+<script>(function(){var root="/",p=location.pathname;if(p.indexOf(root)!==0)return;if(/[?&]from=site/.test(location.search))return;var r=p.slice(root.length);if(!/^(\d{4}\/\d{2}\/|category\/|tag\/|wp-content\/)/.test(r))return;try{if(sessionStorage.getItem('fwd')===p)return;sessionStorage.setItem('fwd',p)}catch(e){}location.replace("https://garethstack.wordpress.com/"+r+(location.search?location.search+'&':'?')+'from=site')})();</script>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <link rel="icon" type="image/png" sizes="48x48" href="https://garethstack.com/assets/icon-48.png">
