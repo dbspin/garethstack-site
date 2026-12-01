@@ -318,6 +318,15 @@ Unfortunately I cannot include well known copyrighted music to accompany my vide
     f.querySelector('[data-form-note]').textContent='This form is not connected yet, so your message was not sent.';
   });
 })();
+
+(function(){
+  /* bio page: marks the year you are reading in the year list */
+  var links=[].slice.call(document.querySelectorAll('.yearnav li a'));if(!links.length)return;
+  var marks=links.map(function(a){return document.getElementById(a.getAttribute('href').slice(1))});
+  function mark(){var n=-1;marks.forEach(function(m,i){if(m&&m.getBoundingClientRect().top<=140)n=i});
+    links.forEach(function(a,i){if(i===n)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current')})}
+  addEventListener('scroll',mark,{passive:true});addEventListener('resize',mark);mark();
+})();
 </script>
 </body>
 </html>
