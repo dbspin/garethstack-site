@@ -182,14 +182,15 @@ main.wrap{padding-top:30px}
 .lifewrap{position:relative}.yearcol{display:none}.yrmark{display:block;scroll-margin-top:16px}
 @media (min-width:1100px){.yearcol{display:block;position:absolute;left:0;top:0;bottom:0;width:128px}
 .yearnav{position:sticky;top:16px;max-height:calc(100vh - 32px);overflow-y:auto;scrollbar-width:thin}
-.yearnav h2{margin:0 0 6px;padding-bottom:5px;border-bottom:3px double #17150f;font:600 14px 'EB Garamond',Georgia,serif;letter-spacing:.24em;text-transform:uppercase}
-.yearnav ol{list-style:none;margin:0 0 0 6px;padding:0;border-left:3px solid #b8862b}
-.yearnav li a{display:block;position:relative;padding:3px 6px 3px 18px;color:#17150f;text-decoration:none;font:600 18px/1.25 'Cormorant Garamond',Georgia,serif;letter-spacing:.06em}
-.yearnav li a::before{content:"";position:absolute;left:-7px;top:calc(50% - 5px);width:7px;height:7px;transform:rotate(45deg);background:#fff;border:2px solid #17150f}
-.yearnav li a:hover,.yearnav li a:focus-visible{text-decoration:underline}
-.yearnav li a[aria-current]{background:#17150f;color:#fbfaf6}
-.yearnav li a[aria-current]::before{background:#b8862b}
-.yearnav .tlink{display:block;margin-top:8px;font-size:15px;line-height:1.3}}
+.yearnav h2{margin:0;font:600 11px 'EB Garamond',Georgia,serif;letter-spacing:.24em;text-transform:uppercase;color:#6b6556}
+.bigyr{font:600 58px/.9 'Cormorant Garamond',Georgia,serif;color:#1d3768;letter-spacing:-.01em;margin:4px 0 10px;padding-bottom:10px;border-bottom:3px solid #1d3768;min-height:62px;display:flex;align-items:flex-end}
+.bigyr.sm{font-size:27px;line-height:1}
+.yearnav ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:0 2px}
+.yearnav li:first-child{grid-column:1/-1}
+.yearnav li a{display:block;padding:1px 0;color:#6b6556;text-decoration:none;font:500 14px/1.5 'EB Garamond',Georgia,serif}
+.yearnav li a:hover,.yearnav li a:focus-visible{color:#17150f;text-decoration:underline}
+.yearnav li a[aria-current]{color:#1d3768;font-weight:700;text-decoration:underline}
+.yearnav .tlink{display:block;margin-top:8px;font-size:13px;line-height:1.3}}
 </style>
 <meta name="description" content="My life in pieces: Gareth Stack’s full-length biography, from neuroscience and radio to education activism, music video, short stories and arts journalism.">
 <link rel="canonical" href="https://garethstack.com/bio.html">
@@ -234,7 +235,7 @@ dialog.player button{cursor:pointer;font:inherit;padding:6px 18px}
 <main class="wrap">
 <div class="head title"><h1 class="pagename">My life in pieces</h1></div>
 <div class="lifewrap">
-<div class="yearcol"><nav class="yearnav" aria-label="Jump to a year"><h2>Years</h2><ol><li><a href="#yr-college">College</a></li><li><a href="#yr-2008">2008</a></li><li><a href="#yr-2009">2009</a></li><li><a href="#y-marshmallow-ladyboy-jesus">2010</a></li><li><a href="#yr-2011">2011</a></li><li><a href="#yr-2012">2012</a></li><li><a href="#yr-2013">2013</a></li><li><a href="#yr-2014">2014</a></li><li><a href="#yr-2015">2015</a></li><li><a href="#y-tickled-by-freaks">2016</a></li><li><a href="#y-the-free-school">2017</a></li><li><a href="#y-the-listening-stage">2018</a></li><li><a href="#yr-2019">2019</a></li><li><a href="#yr-2020">2020</a></li><li><a href="#y-sonairte-in-winter">2021</a></li><li><a href="#y-television-news-camera">2023</a></li><li><a href="#yr-2024">2024</a></li><li><a href="#yr-2025">2025</a></li><li><a href="#yr-2026">2026</a></li></ol><a class="tlink" href="#timeline">Full timeline ↓</a></nav></div>
+<div class="yearcol"><nav class="yearnav" aria-label="Jump to a year"><h2>Years</h2><div class="bigyr" aria-hidden="true"></div><ol><li><a href="#yr-college">2003 – 2007</a></li><li><a href="#yr-2008">2008</a></li><li><a href="#yr-2009">2009</a></li><li><a href="#y-marshmallow-ladyboy-jesus">2010</a></li><li><a href="#yr-2011">2011</a></li><li><a href="#yr-2012">2012</a></li><li><a href="#yr-2013">2013</a></li><li><a href="#yr-2014">2014</a></li><li><a href="#yr-2015">2015</a></li><li><a href="#y-tickled-by-freaks">2016</a></li><li><a href="#y-the-free-school">2017</a></li><li><a href="#y-the-listening-stage">2018</a></li><li><a href="#yr-2019">2019</a></li><li><a href="#yr-2020">2020</a></li><li><a href="#y-sonairte-in-winter">2021</a></li><li><a href="#y-television-news-camera">2023</a></li><li><a href="#yr-2024">2024</a></li><li><a href="#yr-2025">2025</a></li><li><a href="#yr-2026">2026</a></li></ol><a class="tlink" href="#timeline">Full timeline ↓</a></nav></div>
 <div class="prose bio">
 <figure class="wr" style="width:300px"><img src="assets/12453911d24b.jpg" width="512" height="512" alt="Photograph of a man in a gallery copying the pose of the painted figure beside him"><figcaption class="fig">Portrait of the artist as a youngish man… NYC 2014</figcaption></figure>
 <p>They say biographies should be succinct and to the point. The best thing apparently, is to write the story of your life so that it feels like everything lead up to where you are right now. My life though has been a meander. I have and continue to bounce all over the map – from neuroscience to <a href="radio/">radio</a>, education activism to <a href="https://www.youtube.com/watch?v=u6MI_Lrv_v4&amp;list=PLg3_fvDi8k1TN4SpUgd9bApihFU_aC0bI&amp;index=7" target="_blank" rel="noopener">music video</a>, short stories to arts journalism. My autobiography is a story so convoluted I often have difficulty making sense of it myself. I realised recently that I haven’t tried writing it down for over a decade. Instead I’ve penned edited snippets for funding applications, trying to sound like someone who’s done one thing and well, always. Time to change that. As an aide-mémoire, I’ve pulled together everything I can remember doing from the mid 2000s on. It’s as chaotic and contradictory as this life has been. Its also a reminder to myself that many things have happened, and one or two been accomplished.</p>
@@ -417,7 +418,7 @@ dialog.player button{cursor:pointer;font:inherit;padding:6px 18px}
   var links=[].slice.call(document.querySelectorAll('.yearnav li a'));if(!links.length)return;
   var marks=links.map(function(a){return document.getElementById(a.getAttribute('href').slice(1))});
   function mark(){var n=-1;marks.forEach(function(m,i){if(m&&m.getBoundingClientRect().top<=140)n=i});
-    links.forEach(function(a,i){if(i===n)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current')})}
+    links.forEach(function(a,i){if(i===n)a.setAttribute('aria-current','true');else a.removeAttribute('aria-current')});var big=document.querySelector('.bigyr');if(big){var t=n<0?links[0].textContent:links[n].textContent;big.textContent=t;big.classList.toggle('sm',t.length>4)}}
   addEventListener('scroll',mark,{passive:true});addEventListener('resize',mark);mark();
 })();
 </script>
