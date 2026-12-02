@@ -280,5 +280,6 @@ dialog.player button{cursor:pointer;font:inherit;padding:6px 18px}
   addEventListener('scroll',mark,{passive:true});addEventListener('resize',mark);mark();
 })();
 </script>
-<script>(function(){document.querySelectorAll(".vplaylist").forEach(function(p){var a=p.querySelector("audio"),b=[].slice.call(p.querySelectorAll("button[data-src]"));function go(i,play){b.forEach(function(x,j){if(j===i)x.setAttribute("aria-current","true");else x.removeAttribute("aria-current")});a.src=b[i].dataset.src;if(play){var r=a.play();if(r)r.catch(function(){})}}b.forEach(function(x,i){x.addEventListener("click",function(){go(i,true)})});a.addEventListener("ended",function(){var i=b.findIndex(function(x){return x.hasAttribute("aria-current")});if(i<b.length-1)go(i+1,true)})})})();</script></body>
+<script>(function(){document.querySelectorAll(".vplaylist").forEach(function(p){var a=p.querySelector("audio"),b=[].slice.call(p.querySelectorAll("button[data-src]"));function go(i,play){b.forEach(function(x,j){if(j===i)x.setAttribute("aria-current","true");else x.removeAttribute("aria-current")});a.src=b[i].dataset.src;if(play){var r=a.play();if(r)r.catch(function(){})}}b.forEach(function(x,i){x.addEventListener("click",function(){go(i,true)})});a.addEventListener("ended",function(){var i=b.findIndex(function(x){return x.hasAttribute("aria-current")});if(i<b.length-1)go(i+1,true)})})})();</script><script data-goatcounter="https://dbspin.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
 </html>
